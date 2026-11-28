@@ -3,4 +3,9 @@ packages:
   - 'packages/*'
 allowBuilds:
   '@parcel/watcher': true
+  '@prisma/engines': true
+  core-js: true
+  esbuild: true
+  prisma: true
   unrs-resolver: true
+  workerd: true

@@ -1,7 +1,14 @@
 {
   "$schema": "https://turborepo.dev/schema.json",
   "tasks": {
+    "db:generate": {
+      "cache": false
+    },
     "build": {
+      "dependsOn": [
+        "^build",
+        "db:generate"
+      ],
       "outputs": [
         "dist/**"
       ]

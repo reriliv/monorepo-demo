@@ -23,7 +23,10 @@
     "paths": {
       "@shared-types/*": [
         "../shared-types/src/*"
-      ]
+      ],
+      // "@demo/db": [
+      //   "../db/src"
+      // ],
     }
   }
 }
