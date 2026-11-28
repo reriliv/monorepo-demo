@@ -1,0 +1,29 @@
+.btn {
+  border: none;
+  padding: 10px 24px;
+  border-radius: 4px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-right: 8px;
+}
+
+.btn:hover:not(:disabled) {
+  filter: brightness(0.85);
+}
+
+.btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  color: #888;
+}
+
+.primary {
+  background: #007bff;
+  color: white;
+}
+
+.secondary {
+  background: #6c757d;
+  color: white;
+}

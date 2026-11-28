@@ -1,5 +1,6 @@
+import { PrismaClient } from '@demo/db';
 import { Injectable, OnModuleDestroy, OnModuleInit } from '@nestjs/common';
-import { PrismaClient } from '../generated/prisma/client';
+// import { PrismaClient } from '../generated/prisma/client';
 import { ConfigService } from '@nestjs/config';
 import { PrismaPg } from '@prisma/adapter-pg';
 
@@ -7,10 +8,7 @@ import { PrismaPg } from '@prisma/adapter-pg';
 export class PrismaService extends PrismaClient implements OnModuleInit, OnModuleDestroy {
   constructor(configService: ConfigService) {
     const adapter = new PrismaPg({
-      connectionString: configService.getOrThrow<string>('DATABASE_URL'),
-      // options: '-c search_path=public',
-      // max: 10,
-      // idleTimeoutMillis: 30000,
+      connectionString: configService.getOrThrow<string>('DATABASE_URL')
     });
     super({ adapter });
   }

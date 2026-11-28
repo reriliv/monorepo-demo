@@ -1,6 +1,6 @@
 import { Body, Controller, Delete, Get, Param, ParseIntPipe, Post, Query, } from '@nestjs/common';
 import { UserService } from './user.service';
-import { UserModel } from '../../generated/prisma/models';
+import { UserModel } from '../generated/prisma/models';
 
 @Controller("users")
 export class UserController {

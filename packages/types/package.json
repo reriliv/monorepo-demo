@@ -1,0 +1,28 @@
+{
+  "name": "@demo/types",
+  "version": "1.0.0",
+  "private": true,
+  "main": "./dist/index.ts",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "clean": "rm -rf dist",
+    "build": "tsc",
+    "prepare": "npm run clean && npm run build"
+  },
+  "dependencies": {
+    "@demo/db": "workspace:*",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}

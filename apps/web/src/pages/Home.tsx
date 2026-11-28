@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react';
+import { HtmlToPdfExporter } from '../features';
 
 const Home = () => {
   const abortController = useRef<AbortController | null>(null);
@@ -83,6 +84,8 @@ const Home = () => {
       <button onClick={stopStream}>中断</button>
 
       <div ref={outputRef}></div>
+
+      <HtmlToPdfExporter />
     </div>
   );
 };

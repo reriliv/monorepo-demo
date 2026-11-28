@@ -1,0 +1,108 @@
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+
+.title {
+  margin-bottom: 16px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.cardTitle {
+  margin: 0 0 12px 0;
+  font-size: 18px;
+}
+
+.fieldGroup {
+  margin-bottom: 8px;
+}
+
+.label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  font-size: 15px;
+}
+
+.textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-family: monospace;
+  font-size: 14px;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+.input {
+  padding: 6px 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-family: monospace;
+  font-size: 14px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.info {
+  color: #666;
+  font-size: 13px;
+  margin-top: 6px;
+  margin-bottom: 0;
+}
+
+.actionBar {
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.hint {
+  color: #888;
+  font-size: 13px;
+  margin-left: 8px;
+}
+
+.preview {
+  min-height: 140px;
+  padding: 20px;
+  border: 2px dashed #ddd;
+  border-radius: 4px;
+  background: #fafafa;
+  overflow: auto;
+}
+
+.preview img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.status {
+  margin-left: 10px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.statusLoading {
+  color: #ff9800;
+}
+
+.statusSuccess {
+  color: #4caf50;
+}
+
+.statusError {
+  color: #f44336;
+}
