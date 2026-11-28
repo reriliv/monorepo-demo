@@ -356,7 +356,7 @@ table {
 }
 
 .clearfix {
-  *zoom: 1
+  zoom: 1
 }
 
 .fl {
@@ -441,7 +441,7 @@ table {
   margin-left: 3px;
   position: relative;
   top: 3px;
-  *top: 0
+  top: 0
 }
 
 .header .bar a {

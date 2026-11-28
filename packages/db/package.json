@@ -16,7 +16,9 @@
     "db:generate": "prisma generate",
     "db:migrate": "prisma migrate dev",
     "db:push": "prisma db push",
-    "build": "rm -rf dist && tsc"
+    "clean": "rm -rf ./dist",
+    "build": "tsc",
+    "prepare": "npm run clean && npm run build"
   },
   "keywords": [],
   "author": "",
