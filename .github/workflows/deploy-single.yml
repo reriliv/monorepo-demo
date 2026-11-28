@@ -10,6 +10,7 @@ on:
         options:
           - web
           - api
+          - docker-agent
           # 有新增 app 记得在这里加一行
 
 permissions:

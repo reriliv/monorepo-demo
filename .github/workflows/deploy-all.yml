@@ -19,7 +19,7 @@ jobs:
         run: |
           # 在这里维护你想要一键部署的项目列表
           # 注意：必须是合法的 JSON 数组格式，并且字符串用双引号
-          echo 'matrix=["web", "api"]' >> "$GITHUB_OUTPUT"
+          echo 'matrix=["web", "api", "docker-agent"]' >> "$GITHUB_OUTPUT"
 
   # 2. 并发部署列表中的所有项目
   deploy:
