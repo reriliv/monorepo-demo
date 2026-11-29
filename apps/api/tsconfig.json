@@ -19,14 +19,6 @@
     "forceConsistentCasingInFileNames": true,
     "noImplicitAny": false,
     "strictBindCallApply": false,
-    "noFallthroughCasesInSwitch": false,
-    "paths": {
-      "@shared-types/*": [
-        "../shared-types/src/*"
-      ],
-      // "@demo/db": [
-      //   "../db/src"
-      // ],
-    }
+    "noFallthroughCasesInSwitch": false
   }
 }
